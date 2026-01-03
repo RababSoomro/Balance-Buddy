@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+.premium-bg {
+  background:
+    /* subtle diagonal lines */
+    repeating-linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.03),
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px,
+      transparent 80px
+    ),
+    /* main dark gradient */
+    linear-gradient(
+      135deg,
+      #001b3a,
+      #002855,
+      #003f7d,
+      #001b3a
+    );
+
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+.animate-shimmer {
+  animation: shimmer 2.5s linear infinite;
+}
